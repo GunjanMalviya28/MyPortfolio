@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gunjan Malviya — Software Engineer Portfolio. Angular, React.js, JavaScript, full-stack web development." />
+  <title>Gunjan Malviya — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated background canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-text">GM</span>
+      <span class="logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+
+      <div class="hero-content">
+        <div class="hero-tag reveal">
+          <span class="dot-pulse"></span>
+          Available for opportunities
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-line reveal">Hi, I'm</span>
+          <span class="title-name reveal">
+            <span class="gradient-text">Gunjan Malviya</span>
+          </span>
+          <span class="title-role reveal">
+            <span class="typed" id="typed"></span><span class="cursor-blink">|</span>
+          </span>
+        </h1>
+
+        <p class="hero-desc reveal">
+          Software Engineer crafting scalable web applications with
+          <span class="highlight">Angular</span>,
+          <span class="highlight">React.js</span>, and
+          <span class="highlight">TypeScript</span>.
+          Passionate about clean code, elegant UI, and solving real problems.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span>Get In Touch</span>
+          </a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <div class="meta-item">
+            <div class="meta-num counter" data-target="2">0</div>
+            <div class="meta-label">Years<br/>Experience</div>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <div class="meta-num counter" data-target="300" data-suffix="+">0</div>
+            <div class="meta-label">Problems<br/>Solved</div>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <div class="meta-num counter" data-target="5" data-suffix="★">0</div>
+            <div class="meta-label">HackerRank<br/>C++</div>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <div class="meta-num">8.98</div>
+            <div class="meta-label">CGPA<br/>B.Tech CSE</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+
+      <!-- Floating tech badges -->
+      <div class="floating-badges" aria-hidden="true">
+        <div class="badge-float" style="--x:8%; --y:22%; --d:0s;">Angular</div>
+        <div class="badge-float" style="--x:88%; --y:18%; --d:1.2s;">React</div>
+        <div class="badge-float" style="--x:5%; --y:70%; --d:2.4s;">TypeScript</div>
+        <div class="badge-float" style="--x:90%; --y:75%; --d:3.6s;">REST APIs</div>
+        <div class="badge-float" style="--x:50%; --y:8%; --d:4.8s;">JavaScript</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">01</div>
+          <h2 class="section-title reveal">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="about-lead">
+              Results-driven and detail-oriented <strong>Software Engineer</strong>
+              with hands-on experience building modern web applications end-to-end.
+            </p>
+            <p>
+              I currently work as a Junior Software Engineer at
+              <span class="accent">Guava Trees Softech</span>, where I develop
+              and maintain <span class="accent">Krewly Hub</span>, a production-grade enterprise platform using Angular and TypeScript.
+              I love turning complex requirements into clean, maintainable code and
+              intuitive interfaces.
+            </p>
+            <p>
+              I focus on <strong>component-driven architecture</strong>,
+              <strong>responsive design</strong>, and
+              <strong>RESTful API integration</strong> — shipping features that
+              hold up in real client environments under Agile/Scrum.
+            </p>
+
+            <div class="about-info">
+              <div class="info-row">
+                <span class="info-key">Based in</span>
+                <span class="info-val">Bhopal, MP, India</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Education</span>
+                <span class="info-val">B.Tech CSE — CGPA 8.98</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Focus</span>
+                <span class="info-val">Frontend · Full-stack · UX</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Status</span>
+                <span class="info-val"><span class="status-dot"></span>Open to work</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="card-glow"></div>
+            <div class="terminal">
+              <div class="terminal-header">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="terminal-title">~ /gunjan/profile.ts</span>
+              </div>
+              <pre class="terminal-body"><span class="t-key">const</span> <span class="t-var">developer</span> <span class="t-op">=</span> {
+  <span class="t-prop">name</span>: <span class="t-str">'Gunjan Malviya'</span>,
+  <span class="t-prop">role</span>: <span class="t-str">'Software Engineer'</span>,
+  <span class="t-prop">stack</span>: [<span class="t-str">'Angular'</span>, <span class="t-str">'React'</span>, <span class="t-str">'TypeScript'</span>],
+  <span class="t-prop">currentlyAt</span>: <span class="t-str">'Guava Trees Softech'</span>,
+  <span class="t-prop">loves</span>: [
+    <span class="t-str">'clean code'</span>,
+    <span class="t-str">'great UX'</span>,
+    <span class="t-str">'solving problems'</span>
+  ],
+  <span class="t-prop">openTo</span>: <span class="t-bool">true</span>,
+};</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">02</div>
+          <h2 class="section-title reveal">Experience</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <article class="tl-item reveal">
+            <div class="tl-marker">
+              <span class="marker-pulse"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-period">Dec 2024 — Present · Bhopal, MP</div>
+              <h3 class="tl-role">Junior Software Engineer</h3>
+              <div class="tl-company">Guava Trees Softech Pvt. Ltd.</div>
+              <ul class="tl-list">
+                <li>Developed and maintained <strong>Krewly Hub</strong> using Angular, TypeScript, Sourcetree, Postman, and REST APIs.</li>
+                <li>Created reusable UI components with Angular Material and optimized application performance.</li>
+                <li>Implemented role-based authentication and leave management modules for live project delivery.</li>
+                <li>Collaborated with clients and team members under Agile/Scrum for successful project outcomes.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>Angular</span>
+                <span>TypeScript</span>
+                <span>Angular Material</span>
+                <span>REST APIs</span>
+                <span>Postman</span>
+                <span>Sourcetree</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-marker">
+              <span class="marker-pulse"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-period">Jan 2024 — Apr 2024 · Bhopal, MP</div>
+              <h3 class="tl-role">Software Development Intern</h3>
+              <div class="tl-company">Netlink Software Pvt. Ltd.</div>
+              <ul class="tl-list">
+                <li>Hands-on experience developing interactive web applications using React.js, JavaScript, HTML, and CSS.</li>
+                <li>Collaborated with senior developers on front-end development, UI/UX design, and responsive layouts.</li>
+                <li>Focused on best practices for clean code, debugging, and performance optimization.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>React.js</span>
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>UI/UX</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-marker">
+              <span class="marker-pulse"></span>
+            </div>
+            <div class="tl-content">
+              <div class="tl-period">2020 — 2024 · Bhopal, MP</div>
+              <h3 class="tl-role">B.Tech, Computer Science Engineering</h3>
+              <div class="tl-company">Technocrats Institute of Technology</div>
+              <ul class="tl-list">
+                <li>Graduated with CGPA of <strong>8.98</strong>.</li>
+                <li>Team Leader in Smart India Hackathon (SIH) leading 5 team members.</li>
+                <li>Built strong foundations in Data Structures, Algorithms, OOP, and Web Development.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>CGPA 8.98</span>
+                <span>SIH Leader</span>
+                <span>DSA</span>
+                <span>OOP</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">03</div>
+          <h2 class="section-title reveal">Featured Projects</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-card-large reveal">
+            <div class="project-glow"></div>
+            <div class="project-visual">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-content mock-ems">
+                  <div class="mock-sidebar">
+                    <div class="mock-sb-item active"></div>
+                    <div class="mock-sb-item"></div>
+                    <div class="mock-sb-item"></div>
+                    <div class="mock-sb-item"></div>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-row mock-row-header"></div>
+                    <div class="mock-row"></div>
+                    <div class="mock-row"></div>
+                    <div class="mock-row"></div>
+                    <div class="mock-row"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Production · Live</span>
+                <span class="project-year">2024 — Present</span>
+              </div>
+              <h3 class="project-title">Krewly Hub</h3>
+              <p class="project-desc">
+                Full-featured enterprise platform built at Guava Trees Softech. Modules for employee, department,
+                and role management with secure CRUD, role-based authentication, leave management,
+                and Angular Material UI.
+              </p>
+              <div class="project-tags">
+                <span>Angular</span>
+                <span>TypeScript</span>
+                <span>Angular Material</span>
+                <span>REST APIs</span>
+                <span>RBAC</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-glow"></div>
+            <div class="project-visual">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-content mock-lock">
+                  <div class="lock-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <rect x="4" y="11" width="16" height="10" rx="2"/>
+                      <path d="M8 11V7a4 4 0 1 1 8 0v4"/>
+                    </svg>
+                  </div>
+                  <div class="lock-pwd">••••••••••••</div>
+                  <div class="lock-bars">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Personal</span>
+                <span class="project-year">React.js</span>
+              </div>
+              <h3 class="project-title">LockMaster</h3>
+              <p class="project-desc">
+                Secure password generator with custom rules and strength analysis.
+                Clean, intuitive interface designed for users of every skill level.
+              </p>
+              <div class="project-tags">
+                <span>React.js</span>
+                <span>JavaScript</span>
+                <span>UX</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-glow"></div>
+            <div class="project-visual">
+              <div class="mock-window">
+                <div class="mock-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-content mock-text">
+                  <div class="text-line"></div>
+                  <div class="text-line short"></div>
+                  <div class="text-line"></div>
+                  <div class="text-line medium"></div>
+                  <div class="text-actions">
+                    <span>Aa</span><span>aA</span><span>↻</span><span>⎘</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-type">Personal</span>
+                <span class="project-year">React.js</span>
+              </div>
+              <h3 class="project-title">TextUtils</h3>
+              <p class="project-desc">
+                Text manipulation toolkit with multiple analysis and editing utilities.
+                Responsive design and modern UI patterns for friction-free usability.
+              </p>
+              <div class="project-tags">
+                <span>React.js</span>
+                <span>Responsive</span>
+                <span>UI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">04</div>
+          <h2 class="section-title reveal">Skills &amp; Tools</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="skills-wrap">
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Languages</h3>
+            <div class="skill-list">
+              <div class="skill-bar" data-level="85"><span class="skill-name">JavaScript</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">85%</span></div>
+              <div class="skill-bar" data-level="90"><span class="skill-name">TypeScript</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">90%</span></div>
+              <div class="skill-bar" data-level="80"><span class="skill-name">C++</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">80%</span></div>
+              <div class="skill-bar" data-level="75"><span class="skill-name">SQL</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">75%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Frameworks &amp; Web</h3>
+            <div class="skill-list">
+              <div class="skill-bar" data-level="92"><span class="skill-name">Angular</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">92%</span></div>
+              <div class="skill-bar" data-level="80"><span class="skill-name">React.js</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">80%</span></div>
+              <div class="skill-bar" data-level="88"><span class="skill-name">HTML &amp; CSS</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">88%</span></div>
+              <div class="skill-bar" data-level="85"><span class="skill-name">Angular Material</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">85%</span></div>
+              <div class="skill-bar" data-level="78"><span class="skill-name">Bootstrap</span><div class="bar"><div class="bar-fill"></div></div><span class="skill-pct">78%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Concepts &amp; Tools</h3>
+            <div class="chip-cloud">
+              <span class="chip">RESTful APIs</span>
+              <span class="chip">OOP</span>
+              <span class="chip">Responsive Design</span>
+              <span class="chip">Agile / Scrum</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Sourcetree</span>
+              <span class="chip">Postman</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Code::Blocks</span>
+              <span class="chip">UI / UX</span>
+              <span class="chip">CRUD</span>
+              <span class="chip">RBAC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievements reveal">
+          <h3 class="ach-title">Accomplishments</h3>
+          <div class="ach-grid">
+            <div class="ach">
+              <div class="ach-icon">🏆</div>
+              <div class="ach-text">Team Leader at <strong>Smart India Hackathon</strong> with 5 members</div>
+            </div>
+            <div class="ach">
+              <div class="ach-icon">⚡</div>
+              <div class="ach-text"><strong>300+</strong> problems solved on CodeChef</div>
+            </div>
+            <div class="ach">
+              <div class="ach-icon">🥈</div>
+              <div class="ach-text"><strong>Silver Badge</strong> on CodeChef in Problem Solving</div>
+            </div>
+            <div class="ach">
+              <div class="ach-icon">⭐</div>
+              <div class="ach-text"><strong>5-Star</strong> rating in C++ on HackerRank</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-num">05</div>
+          <h2 class="section-title reveal">Let's Connect</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contact-wrap reveal">
+          <h3 class="contact-headline">
+            Have a project in mind, a role to fill, or just want to say hi?
+          </h3>
+          <p class="contact-sub">
+            I'm currently open to new opportunities. The fastest way to reach me is by email.
+          </p>
+
+          <a href="mailto:malviyagunjan1234@gmail.com" class="contact-cta">
+            <span>malviyagunjan1234@gmail.com</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+
+          <div class="contact-channels">
+            <a href="tel:+918120638305" class="channel">
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <div class="channel-label">Phone</div>
+                <div class="channel-val">+91 8120638305</div>
+              </div>
+            </a>
+
+            <a href="https://github.com/" target="_blank" rel="noopener" class="channel">
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z"/>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <div class="channel-label">GitHub</div>
+                <div class="channel-val">View profile</div>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="channel">
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <div class="channel-label">LinkedIn</div>
+                <div class="channel-val">Connect with me</div>
+              </div>
+            </a>
+
+            <a href="https://www.google.com/maps/place/Bhopal" target="_blank" rel="noopener" class="channel">
+              <div class="channel-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <div class="channel-label">Location</div>
+                <div class="channel-val">Bhopal, MP, India</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div class="footer-left">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">Gunjan Malviya</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <div class="footer-right">
+        <span>Designed &amp; built with care · 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
