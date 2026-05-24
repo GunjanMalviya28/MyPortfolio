@@ -1,0 +1,11 @@
+{
+  "name": "myportfolio",
+  "version": "1.0.0",
+  "homepage": "https://GunjanMalviya28.github.io/MyPortfolio",
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
